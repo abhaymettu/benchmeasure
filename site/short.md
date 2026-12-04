@@ -1,4 +1,4 @@
-How far can you trust the ranking on an AI leaderboard? I ran the three standard psychometric checks (reliability, invariance, validity) on SWE-bench Verified, using the per-task results of 173 public submissions.
+I ran the three standard psychometric checks (reliability, invariance, validity) on SWE-bench Verified, using the per-task results of 173 public submissions.
 
 - Ranking reliability is 0.994 across all submissions and about 0.68 among the top 20.
 - None of the 19 neighbouring pairs in the top 20 can be told apart by a paired test.
