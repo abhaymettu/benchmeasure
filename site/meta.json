@@ -1,5 +1,6 @@
 {
   "title": "Benchmarks are measurement instruments",
+  "gist": "How far can you trust the ranking on an AI leaderboard? The checks psychologists use on any test, run on AI and agent benchmarks, with one command for any results file.",
   "summary": "Three standard psychometric checks, run on AI benchmarks: does the score replicate, does a task mean the same for every model, and how much can the score predict. Measured on public item-level data, with a one-command tool that runs all three on any results file.",
   "repo": "https://github.com/abhaymettu/benchmeasure",
   "related_repos": [
@@ -36,5 +37,10 @@
       "command": "uv run python experiments/swebench.py  # results/swebench.json: invariance.open_vs_closed.heldout_swing_k50.test_gap, .mean_max_shift"
     }
   ],
-  "quick_start": "pip install git+https://github.com/abhaymettu/benchmeasure && benchmeasure demo"
+  "quick_start": "pip install git+https://github.com/abhaymettu/benchmeasure && benchmeasure demo",
+  "site": {
+    "blurb": "How far can you trust an AI leaderboard's ranking? On SWE-bench Verified the board as a whole holds up at 0.994, but its top 20 reaches only about 0.68 and none of 19 neighbouring pairs can be told apart. The page covers three psychometric checks and the one-command tool.",
+    "line": "How far an AI leaderboard ranking can be trusted",
+    "description": "How far can you trust an AI leaderboard's ranking? On SWE-bench Verified the board as a whole holds up, with a reliability of 0.994. Its top 20 reaches only about 0.68, and none of 19 neighbouring pairs can be told apart."
+  }
 }
